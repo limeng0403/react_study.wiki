@@ -1,0 +1,1 @@
+转载并整理自[http://www.runoob.com](http://www.runoob.com/react/react-components.html)
