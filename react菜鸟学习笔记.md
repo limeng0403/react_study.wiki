@@ -1,5 +1,3 @@
-### react菜鸟学习笔记
-
 **目录**
 
 + [Hello World](https://github.com/limeng0403/react_study/wiki/Hello-World)
