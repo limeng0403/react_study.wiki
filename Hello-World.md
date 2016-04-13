@@ -34,6 +34,7 @@ node app.js
 以上说明了三个库的作用。
 
 下载地址：[https://facebook.github.io/react/](https://facebook.github.io/react/)
+
 至于browser.min.js，因为不是react项目，所以，要找babel-core：[http://www.bootcdn.cn/babel-core/](http://www.bootcdn.cn/babel-core/)
 
 > 注意：如果我们需要使用JSX，则`<script>`标签的type属性需要设置为text/babel。
