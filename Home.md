@@ -1,4 +1,4 @@
-**你懂的，一切都从Hello World开始**
+### 你懂的，一切都从Hello World开始
 
 创建一个html页面，在body体中编写如下代码：
 
@@ -39,7 +39,7 @@ node app.js
 
 运行地址：localhost:3000
 
-**第一阶段 React JSX**
+### 第一阶段 React JSX
 
 React使用JSX来替代常规的JavaScript。
 
@@ -164,7 +164,7 @@ ReactDOM.render(
 
 运行地址：localhost:3000?name=study2
 
-**第二阶段 组件**
+### 第二阶段 组件
 
 React可以渲染HTML标签(strings)或React组件(classes)。
 
