@@ -30,7 +30,7 @@ ReactDOM.render(
 );
 ```
 
-**代码文件：study5.html**
+**代码文件：study5.js**
 
 **运行地址：localhost:3000?name=study5**
 

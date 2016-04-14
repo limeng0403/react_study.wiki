@@ -119,6 +119,6 @@ ReactDOM.render(
 , document.getElementById('example') );
 ```
 
-**代码文件：study2.html**
+**代码文件：study2.js**
 
 **运行地址：localhost:3000?name=study2**

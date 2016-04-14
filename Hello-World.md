@@ -39,6 +39,6 @@ node app.js
 
 > 注意：如果我们需要使用JSX，则`<script>`标签的type属性需要设置为text/babel。
 
-**代码文件：study1.html**
+**代码文件：study1.js**
 
 **运行地址：localhost:3000**
