@@ -53,6 +53,10 @@ ReactDOM.render(
 );
 ```
 
+**代码文件：study9.js**
+
+**运行地址：localhost:3000?name=study9**
+
 实例中通过点击 h2 标签来使得点击计数器加 1。
 
 **替换状态：replaceState**
